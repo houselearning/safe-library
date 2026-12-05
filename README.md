@@ -25,10 +25,10 @@ Welcome to **SafeLibrary**, a project by the [houselearning](https://github.com/
   User experience is tailored for both students and teachers, ensuring appropriate features and content access.
 
 - **Safety-First Design**  
-  Built with privacy and security as core principles. No personal data is collected or tracked.
+  The repository includes pages and tools that load shared analytics, Firebase, cookies, and other external services. Data handling can vary by page and provider; this project does not make a blanket claim that no personal data is collected or transmitted.
 
 - **Web-based & Lightweight**  
-  No installation required—runs in any modern browser. Fast to load and easy to navigate.
+  No app installation is required. Core static pages run in a modern browser; network-backed and embedded tools require their configured external services.
 
 - **Extensible**  
   Add your own lessons and activities or modify existing ones via simple HTML and JS.
@@ -51,7 +51,8 @@ Welcome to **SafeLibrary**, a project by the [houselearning](https://github.com/
 ### Prerequisites
 
 - A modern web browser (Chrome, Firefox, Edge, Safari, etc.)
-- No server or backend required—works entirely client-side.
+- An internet connection for hosted content, shared scripts, authentication, and network-backed tools.
+- A local web server is recommended for testing pages that load modules or root-relative assets.
 
 ### Quick Start
 
@@ -90,10 +91,9 @@ Welcome to **SafeLibrary**, a project by the [houselearning](https://github.com/
 
 ## Safety & Privacy
 
-- No personal data is collected, stored, or transmitted.
-- All code is open source; review or modify as needed for your environment.
-- Designed with security best practices for web content in educational settings.<br>
-[See the privacy statement](https://www.houselearning.org/privacy.html)
+- Some pages use Firebase authentication or Firestore, shared analytics and consent scripts, browser storage, and third-party embedded content. These services may process account, activity, device, or network data according to their configuration and policies.
+- Review the relevant page code, provider terms, and the [HouseLearning privacy statement](https://www.houselearning.org/privacy.html) before using the site with learners.
+- Review and configure external integrations for your environment; the presence of educational content does not by itself certify a page or embedded provider for a particular privacy or compliance requirement.
 ---
 
 ## Contributing
